@@ -1,8 +1,8 @@
-Aquí, encontrarás material docente
+Aquí, subo material docente —que he ido creando desde 2020— de la asignatura [Programación y Diseño Orientado a Objetos](https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/programacion-diseno-orientado-objetos). La guía docente puede consultarse [aquí](https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/programacion-diseno-orientado-objetos/guia-docente).
 
-# Diseño de Interfaces Gráficas de Usuario (GUI's —en inglés)
+# Diseño de Interfaces Gráficas de Usuario en Java (GUI's —en inglés)
 
-## Introducción al diseño de interfaces 
+## Introducción al diseño de interfaces
 
 * [Introduction to create Java GUIs with WindowBuilder PRO [Without Audio]](https://www.youtube.com/watch?v=TUL3qEoZkR4) (+100k views)
 * [Introduction to create Java GUIs with WindowBuilder PRO [Spanish Audio]](https://www.youtube.com/watch?v=5bLIPzKAeAk)
