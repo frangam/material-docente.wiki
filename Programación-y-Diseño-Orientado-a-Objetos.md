@@ -1,7 +1,7 @@
 Aquí, subo material docente —que he ido creando desde 2011— para la asignatura [Programación y Diseño Orientado a Objetos](https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/programacion-diseno-orientado-objetos). La guía docente puede consultarse [aquí](https://www.ugr.es/estudiantes/grados/grado-ingenieria-informatica/programacion-diseno-orientado-objetos/guia-docente).
 
 # Práctica Final en Doble Grado de Ingeniería Informática y Matemáticas
-*[Ejemplo práctico de aplicación Modelo Vista Controlador al juego HayDay](https://doi.org/10.5281/zenodo.6604643)
+* [Ejemplo práctico de aplicación Modelo Vista Controlador al juego HayDay](https://doi.org/10.5281/zenodo.6604643)
 
 # Diseño de Interfaces Gráficas de Usuario en Java (GUI's —en inglés)
 
