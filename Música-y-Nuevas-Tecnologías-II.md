@@ -1,4 +1,4 @@
-Aquí, subo material docente —que he ido creando desde 2020— de la asignatura [Música y Nuevas Tecnologías II](https://hccmusica.ugr.es/docencia/grados/grado-historia-y-ciencias-la-musica/musica-y-nuevas-tecnologias-i), del Grado en Historia y Ciencias de la Música, de la Universidad de Granada. La guía docente puede consultarse [aquí](https://hccmusica.ugr.es/docencia/grados/grado-historia-y-ciencias-la-musica/musica-y-nuevas-tecnologias-ii/guia-docente).
+Aquí, subo material docente —que he ido creando desde 2020— de la asignatura [Música y Nuevas Tecnologías II](https://hccmusica.ugr.es/docencia/grados/grado-historia-y-ciencias-la-musica/musica-y-nuevas-tecnologias-ii), del Grado en Historia y Ciencias de la Música, de la Universidad de Granada. La guía docente puede consultarse [aquí](https://grados.ugr.es/ramas/artes-humanidades/grado-historia-y-ciencias-la-musica/musica-y-nuevas-tecnologias-ii/guia-docente).
 
 ## Presentaciones de clases de Teoría
 Diapositivas utilizadas como material docente en las clases
